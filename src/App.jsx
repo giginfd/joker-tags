@@ -76,7 +76,7 @@ const FITS = {
   georgia: {
     key: "georgia",
     name: "GEORGIA",
-    desc: "Mid rise, wide leg.\nTaille mi-haute, jambe large.",
+    desc: "Mid rise, wide leg.\nMi-taille, jambe large.",
     sizes: NUMERIC_SIZES,
   },
   pleated_trouser: {
